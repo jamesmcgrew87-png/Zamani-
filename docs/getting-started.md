@@ -75,9 +75,11 @@ This will install all required packages:
    EMAIL_PASS=your_app_password
    
    # Withdrawal Settings
-   MIN_WITHDRAWAL=0.001
-   MAX_WITHDRAWAL=10
-   WITHDRAWAL_FEE_PERCENT=1
+   MIN_WITHDRAWAL=0.01
+   MAX_WITHDRAWAL=100
+   WITHDRAWAL_FEE_PERCENT=2
+   WITHDRAWAL_COOLDOWN_HOURS=24
+   DAILY_WITHDRAWAL_LIMIT=500
    ```
 
 ## Step 4: Start MongoDB
