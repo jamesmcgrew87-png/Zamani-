@@ -70,9 +70,15 @@ This will install all required packages:
    BITCOIN_NETWORK=mainnet
    
    # Email Configuration (for notifications)
-   EMAIL_SERVICE=gmail
-   EMAIL_USER=your_email@gmail.com
-   EMAIL_PASS=your_app_password
+   EMAIL_SERVICE=sendgrid
+   EMAIL_SENDGRID_API_KEY=your_sendgrid_api_key
+   EMAIL_FROM=noreply@zamani.com
+   EMAIL_FROM_NAME=Zamani Cash App
+   SMTP_HOST=smtp.sendgrid.net
+   SMTP_PORT=587
+   SMTP_SECURE=false
+   SMTP_USER=apikey
+   SMTP_PASS=your_sendgrid_api_key
    
    # Withdrawal Settings
    MIN_WITHDRAWAL=0.01
@@ -240,6 +246,12 @@ Error: Cannot find module 'express'
 - Verify your Infura or Alchemy API keys are correct
 - Check your internet connection
 - Ensure you're using the correct network (mainnet vs testnet)
+
+### Email Configuration Errors
+- Verify your SendGrid API key is correct and valid
+- Ensure the `SMTP_HOST` and `SMTP_PORT` are properly configured
+- Check that the email sender address is verified in your email service provider
+- Confirm `SMTP_USER` is set to `apikey` for SendGrid
 
 ## Next Steps
 
